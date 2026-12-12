@@ -1,0 +1,41 @@
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.125rem; --text-xl: 1.5rem; --text-2xl: 1.953rem; --text-3xl: 2.75rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(3rem, 6vw, 5.75rem);
+  --text-section: clamp(2.75rem, 5.2vw, 5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.5rem); --text-lead: clamp(1.0625rem, 0.3vw + 1rem, 1.1875rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1280px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Sawad colourway: warm near-black, a white profile card, an orange and a lime signal */
+  --color-paper: oklch(18.5% 0.005 50);
+  --color-paper-2: oklch(23% 0.006 50);
+  --color-paper-3: oklch(15% 0.005 50);
+  --color-card: oklch(98.5% 0.003 60);
+  --color-card-ink: oklch(19% 0.006 50);
+  --color-card-muted: oklch(46% 0.008 50);
+  --color-ink: oklch(97% 0.003 60);
+  --color-ink-2: oklch(84% 0.006 60);
+  --color-muted: oklch(70% 0.008 50);
+  --color-dim: oklch(50% 0.006 50);
+  --color-rule: oklch(29% 0.006 50);
+  --color-rule-2: oklch(40% 0.008 50);
+  --color-accent: oklch(56% 0.19 40);
+  --color-accent-ink: oklch(99% 0.003 60);
+  --color-accent-soft: oklch(30% 0.07 42);
+  --color-accent-line: oklch(72% 0.17 50);
+  --color-lime: oklch(91% 0.2 125);
+  --color-lime-ink: oklch(20% 0.03 125);
+  --color-lime-line: oklch(84% 0.12 170);
+  --color-focus: oklch(80% 0.16 60);
+  --color-glow: oklch(62% 0.19 42 / 0.5);
+  --color-grid: oklch(97% 0.003 60 / 0.045);
+  --color-error: oklch(72% 0.15 27); --color-success: oklch(80% 0.17 135);
+
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 18px; --radius-tile: 12px; --radius-pill: 999px; --radius-btn: 10px; --rule-hair: 1px;
+  --tracking-display: -0.01em; --display-weight: 700;
+}
